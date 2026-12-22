@@ -1,0 +1,175 @@
+[
+  {
+    "slug": "easter",
+    "asset": "easter",
+    "title": "Easter",
+    "color": "sage",
+    "motif": "The first door",
+    "synopsis": "In a pastel realm gone beautifully wrong, Eddie Skellibone must confront the difference between wearing a crown and deserving one. Chocolate, chaos and a fractured kingdom set the Lost Holiday Cycle in motion.",
+    "themes": [
+      "Innocence corrupted",
+      "Identity",
+      "Responsibility"
+    ],
+    "youtube": "https://youtu.be/OO-leaaiA3o",
+    "runtime": "23 min"
+  },
+  {
+    "slug": "valentine",
+    "asset": "valentines",
+    "title": "Valentine’s",
+    "color": "rose",
+    "motif": "The broken heart",
+    "synopsis": "The Queen of Broken Hearts reigns over a velvet realm of wounded love. Beneath the roses and the wreckage lies a question of whether a broken heart can learn to love again.",
+    "themes": [
+      "Love and loss",
+      "Obsession",
+      "Grace"
+    ],
+    "youtube": "https://youtu.be/iRtGTP2sWC4"
+  },
+  {
+    "slug": "stpatrick",
+    "asset": "stpatricks",
+    "title": "St. Patrick’s",
+    "color": "emerald",
+    "motif": "The cursed clover",
+    "synopsis": "Beneath the emerald hills, the Brewmeister has turned the spirit of celebration into a cursed monopoly. Jimi the Punk Monk rebels against a kingdom intoxicated by its own power.",
+    "themes": [
+      "Rebellion",
+      "Greed",
+      "Redemption"
+    ],
+    "youtube": "https://youtu.be/6EBKuKmhyOc",
+    "runtime": "36 min"
+  },
+  {
+    "slug": "thanksgiving",
+    "asset": "thanksgiving",
+    "title": "Thanksgiving",
+    "color": "copper",
+    "motif": "The hollow crown",
+    "synopsis": "The holiday realms reel after a hollow victory. At the gathering of the fallen, the feast gives way to war, and the roots of the Nightmare grow darker.",
+    "themes": [
+      "Gratitude",
+      "War",
+      "Survival"
+    ],
+    "youtube": "https://youtu.be/FnmLHG1neAI",
+    "releaseNote": "Updated visual edition."
+  },
+  {
+    "slug": "independence",
+    "asset": "independence-day",
+    "title": "Independence Day",
+    "color": "scarlet",
+    "motif": "The broken oath",
+    "synopsis": "Liberty Town's endless parade conceals a terrible cost. Jimi's journey reaches a reckoning as the promise of freedom collides with the chains of power.",
+    "themes": [
+      "Liberty",
+      "Sacrifice",
+      "Sovereignty"
+    ],
+    "youtube": "https://youtu.be/pFEjSCJZKmk"
+  },
+  {
+    "slug": "mothers",
+    "asset": "mothers-day",
+    "title": "Mother’s Day",
+    "color": "violet",
+    "motif": "The forgotten cradle",
+    "synopsis": "In a land of silent cradles and weeping statues, an all-consuming matriarch demands devotion. The forgotten spirits of motherhood offer another kind of strength: care freely given.",
+    "themes": [
+      "Motherhood",
+      "Memory",
+      "Nurture"
+    ],
+    "youtube": "https://youtu.be/JL0OlsthjXk"
+  },
+  {
+    "slug": "fathers",
+    "asset": "fathers-day",
+    "title": "Father’s Day",
+    "color": "ember",
+    "motif": "The empty throne",
+    "synopsis": "Eddie follows Echo-Flame into a world of haunted legacies and a throne built from empty names. It is a reckoning with lineage, forgiveness and the courage to protect rather than rule.",
+    "themes": [
+      "Lineage",
+      "Forgiveness",
+      "Guardianship"
+    ],
+    "youtube": "https://youtu.be/t-2oR5rDz8o",
+    "releaseNote": "Original released cut. The refreshed visual edition is in editing."
+  },
+  {
+    "slug": "labor",
+    "asset": "labor-day",
+    "title": "Labor Day",
+    "color": "iron",
+    "motif": "The endless shift",
+    "synopsis": "In a city of endless factories, workers are trapped in the repetition of time stolen from them. Unio uncovers a memory that might restore the dignity of work itself.",
+    "themes": [
+      "Dignity",
+      "Solidarity",
+      "Freedom"
+    ],
+    "youtube": "https://youtu.be/GwKvH03Ukts"
+  },
+  {
+    "slug": "newyears",
+    "asset": "new-years",
+    "title": "New Year’s",
+    "color": "gold",
+    "motif": "The eternal countdown",
+    "synopsis": "A ballroom trapped at midnight is ruled by the Clockwork King. In a realm where endings are forbidden, renewal becomes the most dangerous promise of all.",
+    "themes": [
+      "Time",
+      "Renewal",
+      "Consequence"
+    ],
+    "youtube": null
+  },
+  {
+    "slug": "birthday",
+    "asset": "your-birthday",
+    "title": "Your Birthday",
+    "color": "orange",
+    "motif": "The forgotten name",
+    "synopsis": "A carnival of candles, cakes and corrupted memories loops a celebration that never ends. Beneath the Clowncake's smile, the true gift is the memory of who you are.",
+    "themes": [
+      "Memory",
+      "Identity",
+      "Belonging"
+    ],
+    "youtube": "https://youtu.be/icq_A4nuWEc"
+  },
+  {
+    "slug": "election",
+    "asset": "election-day",
+    "title": "Election Day",
+    "color": "pink",
+    "motif": "The oath glyph",
+    "synopsis": "Voteton trembles beneath a glyphquake. MirrorMask feeds on division, and GlyphGirl crosses into the Nightmare Realm to uncover the truth beneath False Flag Square.",
+    "themes": [
+      "Truth",
+      "Choice",
+      "Civic responsibility"
+    ],
+    "youtube": null
+  },
+  {
+    "slug": "nightmare",
+    "asset": "the-nightmare",
+    "title": "The Nightmare",
+    "color": "moon",
+    "motif": "The final gate",
+    "synopsis": "The holiday doors converge. The Nightmare King waits beyond the last threshold, and Cerby stands at the heart of the cycle's final mystery.",
+    "themes": [
+      "Entropy",
+      "Memory",
+      "The end of the cycle"
+    ],
+    "youtube": null,
+    "finale": true
+  }
+]
