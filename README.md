@@ -10,3 +10,8 @@ npm run build
 npm run check
 ```
 Vercel publishes `dist/`. Historical /film/* URLs are preserved, and old /teaser/* URLs redirect to their corresponding chapter. The /teaser/prequel and /film/prequel routes redirect to the finale. All new artwork is locally hosted. Generated stylized backdrop is atmospheric promotional art, not a film still.
+
+
+## Public AI and crawler access
+
+The published site is static HTML and permits crawling with robots.txt. Each release is generated from the same film metadata source for human pages, JSON-LD, the image sitemap, `/llms.txt`, `/llms-full.txt`, and `/catalog.json`. The last two supply full public film/credits/artwork metadata in plain text and JSON. Unconfirmed links remain null; Spotify search links are labeled as searches. Public crawl access is distinct from a copyright license. Run `npm run build && npm run check` after metadata changes.
