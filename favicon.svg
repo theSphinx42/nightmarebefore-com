@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" fill="#07020A" rx="4"/>
-  <!-- Rose petals -->
-  <circle cx="16" cy="12" r="6" fill="#6B1A2A"/>
-  <circle cx="13" cy="10" r="3.5" fill="#8B1A2A"/>
-  <circle cx="19" cy="10" r="3.5" fill="#8B1A2A"/>
-  <circle cx="16" cy="8"  r="3.5" fill="#8B1A2A"/>
-  <circle cx="16" cy="12" r="3" fill="#C41A1A"/>
-  <!-- Stem -->
-  <rect x="15.2" y="17" width="1.6" height="8" fill="#2A1A10" rx="0.8"/>
-  <!-- Leaf -->
-  <path d="M16.8 21 Q21 19 20.5 23 Q17 22 16.8 21Z" fill="#0F2010"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#090d0f"/><path fill="#261c17" stroke="#b99766" stroke-width="2" d="M18 55V29a14 14 0 0 1 28 0v26z"/><path stroke="#b99766" stroke-opacity=".7" fill="none" d="M23 51V29a9 9 0 0 1 18 0v22z"/><circle cx="36" cy="37" r="2" fill="#edc47b"/></svg>
